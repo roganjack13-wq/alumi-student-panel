@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 機密與個人設定（不上傳）
+.env
+研究室sdk/llm_config.json
+saved_logins.dat
+*.dat
+真實資料/設定.json
+真實資料/ai_settings.json
+真實資料/risk_levels.json
+telegram/push_targets.json
+telegram/push_state.ini
+前端版面/q2_dual.json
+
+# 記錄檔（帳務原始資料含帳號，不上傳）
+*.log
+logs/
+positions_raw.txt
+
+# 修改前備份
+*.備份*
